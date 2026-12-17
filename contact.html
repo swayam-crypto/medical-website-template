@@ -2,171 +2,313 @@
 <html lang="en">
 
 <head>
-    <meta name="robots" content="noindex, nofollow">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sample Clinic & Diagnostic Preview">
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sample Clinic & Diagnostic Preview">
 
-    <title>Contact - Sample Care Clinic</title>
+  <title>Contact - Sample Care Clinic</title>
 
-    <link rel="icon" type="image/x-icon" href="assets/imgs/logo/favicon.png">
+  <link rel="icon" type="image/x-icon" href="assets/imgs/logo/favicon.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <link rel="stylesheet" href="assets/css/progressbar.css">
-    <link rel="stylesheet" href="assets/css/meanmenu.min.css">
-    <link rel="stylesheet" href="assets/css/master.css">
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/progressbar.css">
+  <link rel="stylesheet" href="assets/css/meanmenu.min.css">
+  <link rel="stylesheet" href="assets/css/master.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="cursor1"></div>
-    <div class="cursor2"></div>
+  <div class="cursor1"></div>
+  <div class="cursor2"></div>
 
-    <div class="preloader">
-        <div class="loading">
-            <div class="bar bar1"></div>
-            <div class="bar bar2"></div>
-            <div class="bar bar3"></div>
-            <div class="bar bar4"></div>
-            <div class="bar bar5"></div>
-            <div class="bar bar6"></div>
-            <div class="bar bar7"></div>
-            <div class="bar bar8"></div>
-        </div>
+  <div class="has-smooth" id="has_smooth"></div>
+  <button id="scroll_top" class="scroll-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <header class="header__area">
+    <div class="header__inner">
+      <div class="header__logo">
+        <a href="index.html">
+          <div class="navigation__logo">
+            <div class="navigation__logo-logomark">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://w3.org">
+                <rect width="28" height="28" rx="6" fill="#F3EF6A" />
+                <path d="M13.0788 5.18059C13.4229 4.36611 14.5771 4.36611 14.9212 5.18059L17.1088 10.3591C17.2101 10.599 17.401 10.7899 17.6409 10.8912L22.8194 13.0788C23.6339 13.4229 23.6339 14.5771 22.8194 14.9212L17.6409 17.1088C17.401 17.2101 17.2101 17.401 17.1088 17.6409L14.9212 22.8194C14.5771 23.6339 13.4229 23.6339 13.0788 22.8194L10.8912 17.6409C10.7899 17.401 10.599 17.2101 10.3591 17.1088L5.18059 14.9212C4.36611 14.5771 4.36611 13.4229 5.18059 13.0788L10.3591 10.8912C10.599 10.7899 10.7899 10.599 10.8912 10.3591L13.0788 5.18059Z" fill="black" />
+              </svg>
+            </div>
+            <h1 class="navigation__logo-title" data-clinic="name">Sample Care Clinic</h1>
+          </div>
+        </a>
+      </div>
+      <div class="header__nav-icon">
+        <button id="open_offcanvas"><img src="assets/imgs/icon/menu-white.png" alt="Menubar Icon"></button>
+      </div>
+      <div class="header__support">
+        <p><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></p>
+      </div>
     </div>
+  </header>
 
-    <div class="has-smooth" id="has_smooth"></div>
-    <button id="scroll_top" class="scroll-top"><i class="fa-solid fa-arrow-up"></i></button>
-
-    <header class="header__area">
-        <div class="header__inner">
-            <div class="header__logo">
-                <a href="index.html">
-                    <div class="navigation__logo">
-                        <div class="navigation__logo-logomark">
-                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="28" rx="6" fill="#F3EF6A"/><path d="M13.0788 5.18059C13.4229 4.36611 14.5771 4.36611 14.9212 5.18059L17.1088 10.3591C17.2101 10.599 17.401 10.7899 17.6409 10.8912L22.8194 13.0788C23.6339 13.4229 23.6339 14.5771 22.8194 14.9212L17.6409 17.1088C17.401 17.2101 17.2101 17.401 17.1088 17.6409L14.9212 22.8194C14.5771 23.6339 13.4229 23.6339 13.0788 22.8194L10.8912 17.6409C10.7899 17.401 10.599 17.2101 10.3591 17.1088L5.18059 14.9212C4.36611 14.5771 4.36611 13.4229 5.18059 13.0788L10.3591 10.8912C10.599 10.7899 10.7899 10.599 10.8912 10.3591L13.0788 5.18059Z" fill="black"/></svg>
-                        </div>
-                        <h1 class="navigation__logo-title" data-clinic="name">Sample Care Clinic</h1>
-                    </div>
-                </a>
-            </div>
-            <div class="header__nav-icon">
-                <button id="open_offcanvas"><img src="assets/imgs/icon/menu-white.png" alt="Menubar Icon"></button>
-            </div>
-            <div class="header__support">
-                <p><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></p>
-            </div>
+  <div class="offcanvas__area">
+    <div class="offcanvas__body">
+      <div class="offcanvas__left">
+        <div class="offcanvas__logo">
+          <div class="navigation__logo">
+            <a href="index.html">
+              <h1 class="navigation__logo-title" style="color: white;" data-clinic="name">Sample Care Clinic</h1>
+            </a>
+          </div>
         </div>
-    </header>
-
-    <div class="offcanvas__area">
-        <div class="offcanvas__body">
-            <div class="offcanvas__left">
-                <div class="offcanvas__logo">
-                    <div class="navigation__logo">
-                        <a href="index.html"><h1 class="navigation__logo-title" style="color: white;" data-clinic="name">Sample Care Clinic</h1></a>
-                    </div>
-                </div>
-                <div class="offcanvas__links">
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="service.html">Services</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="offcanvas__mid">
-                <div class="offcanvas__menu-wrapper">
-                    <nav class="offcanvas__menu">
-                        <ul class="menu-anim">
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about.html">About Us</a></li>
-                            <li><a href="service.html">Services</a></li>
-                            <li><a href="contact.html">Contact</a></li>
-                        </ul>
-                    </nav>
-                </div>
-            </div>
-            <div class="offcanvas__right">
-                <div class="offcanvas__contact">
-                    <h3>Get in touch</h3>
-                    <ul>
-                        <li><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></li>
-                        <li><a href="mailto:desk@samplecareclinic.example" data-clinic-mail="email">desk@samplecareclinic.example</a></li>
-                        <li data-clinic="address">Ghatkopar West, Mumbai, Maharashtra 400086</li>
-                    </ul>
-                </div>
-                <img src="assets/imgs/shape/11.png" alt="shape" class="shape-1">
-                <img src="assets/imgs/shape/12.png" alt="shape" class="shape-2">
-            </div>
-            <div class="offcanvas__close">
-                <button type="button" id="close_offcanvas"><i class="fa-solid fa-xmark"></i></button>
-            </div>
+        <div class="offcanvas__links">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
+      </div>
+      <div class="offcanvas__mid">
+        <div class="offcanvas__menu-wrapper">
+          <nav class="offcanvas__menu">
+            <ul class="menu-anim">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="offcanvas__right">
+        <div class="offcanvas__contact">
+          <h3>Get in touch</h3>
+          <ul>
+            <li><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></li>
+            <li><a href="mailto:desk@samplecareclinic.example" data-clinic-mail="email">desk@samplecareclinic.example</a></li>
+            <li data-clinic="address">Ghatkopar West, Mumbai, Maharashtra 400086</li>
+          </ul>
+        </div>
+        <img src="assets/imgs/shape/11.png" alt="shape" class="shape-1">
+        <img src="assets/imgs/shape/12.png" alt="shape" class="shape-2">
+      </div>
+      <div class="offcanvas__close">
+        <button type="button" id="close_offcanvas"><i class="fa-solid fa-xmark"></i></button>
+      </div>
     </div>
+  </div>
 
-    <div id="smooth-wrapper">
-        <div id="smooth-content">
-            <main>
-                <section class="contact__area-6">
-                    <div class="container g-0 line pt-120 pb-110">
-                        <span class="line-3"></span>
-                        <div class="row">
-                            <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
-                                <div class="sec-title-wrapper">
-                                    <h2 class="sec-title-2 animation__char_come" style="color: var(--primary);">Book or inquire</h2>
-                                </div>
-                            </div>
-                            <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
-                                <div class="contact__text">
-                                    <p>Request an appointment window or home sample pickup. Details are checked before opening WhatsApp.</p>
-                                </div>
-                            </div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main>
+        <section class="contact__area-6">
+          <div class="container g-0 line pt-120 pb-110">
+            <span class="line-3"></span>
+            <div class="row">
+              <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                <div class="sec-title-wrapper">
+                  <h2 class="sec-title-2 animation__char_come" style="color: var(--primary);">Book or inquire</h2>
+                </div>
+              </div>
+              <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                <div class="contact__text">
+                  <p>Request an appointment window or home sample pickup. Details are checked before opening WhatsApp.</p>
+                </div>
+              </div>
+            </div>
+            <div class="row contact__btm">
+              <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-5">
+                <div class="contact__info">
+                  <h3 class="sub-title-anim-top animation__word_come">Clinic desk <br>details</h3>
+                  <ul>
+                    <li><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></li>
+                    <li><a href="mailto:desk@samplecareclinic.example" data-clinic-mail="email">desk@samplecareclinic.example</a></li>
+                    <li><span data-clinic="address">Ghatkopar West, Mumbai, Maharashtra 400086</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xxl-7 col-xl-7 col-lg-7 col-md-7">
+                <div class="contact__form">
+                  <form id="clinicInquiryForm" novalidate>
+                    <div class="row g-3">
+                      <div class="col-xxl-6 col-xl-6 col-12">
+                        <input type="text" id="patientName" name="name" placeholder="Patient Name *" required>
+                      </div>
+                      <div class="col-xxl-6 col-xl-6 col-12">
+                        <input type="tel" id="patientPhone" name="phone" placeholder="10-digit Mobile Number *" maxlength="10" required>
+                      </div>
+                    </div>
+                    <div class="row g-3">
+                      <div class="col-xxl-6 col-xl-6 col-12">
+                        <input type="email" id="patientEmail" name="email" placeholder="Email (optional)">
+                      </div>
+                      <div class="col-xxl-6 col-xl-6 col-12">
+                        <input type="text" id="visitReason" name="subject" placeholder="Consultation or Test *" required>
+                      </div>
+                    </div>
+                    <div class="row g-3">
+                      <div class="col-12">
+                        <textarea id="patientNote" name="message" placeholder="Preferred day/time or area *" required></textarea>
+                      </div>
+                    </div>
+                    <p id="formError" style="color: #c62828; margin-top: 10px; display: none;"></p>
+                    <div class="row g-3">
+                      <div class="col-12">
+                        <div class="btn_wrapper">
+                          <button type="submit" class="wc-btn-primary btn-hover btn-item">
+                            <span></span> Send on <br>WhatsApp <i class="fa-solid fa-arrow-right"></i>
+                          </button>
                         </div>
-                        <div class="row contact__btm">
-                            <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-5">
-                                <div class="contact__info">
-                                    <h3 class="sub-title-anim-top animation__word_come">Clinic desk <br>details</h3>
-                                    <ul>
-                                        <li><a href="tel:+919000000000" data-clinic-tel="phoneDisplay">+91 90000 00000</a></li>
-                                        <li><a href="mailto:desk@samplecareclinic.example" data-clinic-mail="email">desk@samplecareclinic.example</a></li>
-                                        <li><span data-clinic="address">Ghatkopar West, Mumbai, Maharashtra 400086</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="col-xxl-7 col-xl-7 col-lg-7 col-md-7">
-                                <div class="contact__form">
-                                    <form id="clinicInquiryForm" novalidate>
-                                        <div class="row g-3">
-                                            <div class="col-xxl-6 col-xl-6 col-12">
-                                                <input type="text" id="patientName" name="name" placeholder="Patient Name *" required>
-                                            </div>
-                                            <div class="col-xxl-6 col-xl-6 col-12">
-                                                <input type="tel" id="patientPhone" name="phone" placeholder="10-digit Mobile Number *" maxlength="10" required>
-                                            </div>
-                                        </div>
-                                        <div class="row g-3">
-                                            <div class="col-xxl-6 col-xl-6 col-12">
-                                                <input type="email" id="patientEmail" name="email" placeholder="Email (optional)">
-                                            </div>
-                                            <div class="col-xxl-6 col-xl-6 col-12">
-                                                <input type="text" id="visitReason" name="subject" placeholder="Consultation or Test *" required>
-                                            </div>
-                                        </div>
-                                        <div class="row g-3">
-                                            <div class="col-12">
-                                                <textarea id="patientNote" name="message" placeholder="Preferred day/time or area *" required></textarea>
-                                            </div>
-                                        </div>
-                                        <p id="formError" style="color:#c62828;margin-top:10px;display:none;"></p>
-                                        <div class="row g-3">
-                                            <div class="col-12">
-                                                <div class="btn_wrapper">
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer__area" data-scroll-section>
+        <div class="footer__top">
+          <div class="container footer-line"></div>
+          <img src="assets/imgs/thumb/footer.jpeg" alt="Footer Image" data-speed="0.5">
+        </div>
+
+        <div class="footer__btm">
+          <div class="container">
+            <div class="row footer__row">
+              <div class="col-xxl-12">
+                <div class="footer__inner">
+                  <div class="footer__widget">
+                    <div class="navigation__logo">
+                      <h1 class="navigation__logo-title" style="color: white;" data-clinic="name">Sample Care Clinic</h1>
+                    </div>
+                    <p>Sample local clinic preview with synced timings, branch address, and validated WhatsApp inquiry.</p>
+                  </div>
+
+                  <div class="footer__widget-2">
+                    <h2 class="footer__widget-title">Information</h2>
+                    <ul class="footer__link">
+                      <li><a href="about.html">About us</a></li>
+                      <li><a href="service.html">Services</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="footer__widget-3">
+                    <h2 class="footer__widget-title">Contact Us</h2>
+                    <ul class="footer__contact">
+                      <li data-clinic="address">Ghatkopar West, Mumbai, Maharashtra 400086</li>
+                                            <li><a href="tel:+919000000000" class="phone" data-clinic-tel="phoneDisplay">+91 90000 00000</a></li>
+                      <li><a href="mailto:desk@samplecareclinic.example" data-clinic-mail="email">desk@samplecareclinic.example</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="footer__widget-4">
+                    <h2 class="project-title">Need help with timings or directions?</h2>
+                    <div class="btn_wrapper">
+                      <a href="contact.html" class="wc-btn-primary btn-hover btn-item">
+                        <span></span> Contact us <i class="fa-solid fa-arrow-right"></i>
+                      </a>
+                    </div>
+                    <h3 class="contact-time" data-clinic="hours">10:00 AM - 08:30 PM</h3>
+                    <h4 class="contact-day" data-clinic="days">Monday - Saturday</h4>
+                  </div>
+
+                  <div class="footer__copyright">
+                    <p>&copy; <span data-clinic="year">2026</span> | All rights reserved by <a href="index.html" data-clinic="name">Sample Care Clinic</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="assets/js/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/counter.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/ScrollTrigger.min.js"></script>
+  <script src="assets/js/ScrollToPlugin.min.js"></script>
+  <script src="assets/js/ScrollSmoother.min.js"></script>
+  <script src="assets/js/SplitText.min.js"></script>
+  <script src="assets/js/chroma.min.js"></script>
+  <script src="assets/js/mixitup.min.js"></script>
+  <script src="assets/js/vanilla-tilt.js"></script>
+  <script src="assets/js/jquery.meanmenu.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="clinic-config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.CLINIC_CONFIG;
+      if (cfg) {
+        document.title = "Contact - " + cfg.name;
+        document.querySelectorAll("[data-clinic]").forEach(function (el) {
+          const key = el.getAttribute("data-clinic");
+          if (cfg[key]) el.textContent = cfg[key];
+        });
+        document.querySelectorAll("[data-clinic-tel]").forEach(function (el) {
+          el.textContent = cfg.phoneDisplay;
+          el.href = "tel:+" + cfg.phoneDigits;
+        });
+        document.querySelectorAll("[data-clinic-mail]").forEach(function (el) {
+          el.textContent = cfg.email;
+          el.href = "mailto:" + cfg.email;
+        });
+      }
+
+      const form = document.getElementById("clinicInquiryForm");
+      const errBox = document.getElementById("formError");
+      if (!form) return;
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("patientName").value.trim();
+        const phone = document.getElementById("patientPhone").value.trim();
+        const email = document.getElementById("patientEmail").value.trim();
+        const reason = document.getElementById("visitReason").value.trim();
+        const note = document.getElementById("patientNote").value.trim();
+
+        if (!name || !/^[6-9]\d{9}$/.test(phone) || !reason || !note) {
+          errBox.textContent = "Enter name, a valid 10-digit Indian mobile number, visit reason, and preferred time.";
+          errBox.style.display = "block";
+          return;
+        }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          errBox.textContent = "Enter a valid email address or leave it blank.";
+          errBox.style.display = "block";
+          return;
+        }
+
+        errBox.style.display = "none";
+        const clinicName = cfg ? cfg.name : "Sample Care Clinic";
+        const targetDigits = cfg ? cfg.phoneDigits : "919000000000";
+        const text = [
+          "Inquiry for " + clinicName,
+          "Patient: " + name,
+          "Mobile: " + phone,
+          email ? "Email: " + email : null,
+          "Reason: " + reason,
+          "Details: " + note
+        ].filter(Boolean).join("\n");
+
+        const waUrl = ["https:", "", "wa.me", targetDigits].join("/") + "?text=" + encodeURIComponent(text);
+        window.open(waUrl, "_blank", "noopener");
+      });
+    })();
+  </script>
+</body>
+
+</html>
